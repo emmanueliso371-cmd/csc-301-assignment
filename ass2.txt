@@ -1,0 +1,67 @@
+* Difference between arrays and linked lists
+Arrays	                                                                      Linked Lists
+Stored in continuous (fixed) memory	Stored in scattered memory using nodes
+Fixed size	                                                Flexible size (can grow/shrink)
+Fast access: O(1) using index            	Slow access: O(n) — must traverse
+Hard to insert/delete (shift happens)	Easy to insert/delete by pointer change
+* Time complexity of insertion in a linked list
+
+Inserting at beginning → O(1)
+
+Inserting at end → O(n) (must traverse)
+
+Inserting after a given node → O(1)
+
+Overall average: O(n)
+
+* Key differences between primitive data types and ADTs
+Primitive Data Types                                             	ADTs
+Built-in (int, float, char, bool)	Programmer-defined (Stack, Queue, List)
+Hold a single value                	Can hold multiple values
+Simple operations                 	Come with structured operations (push, pop, insert, delete)
+Fixed memory	                        Flexible structures
+* Why arrays are static and linked lists dynamic?
+
+Arrays are static because their size is fixed at creation. Memory is allocated once and cannot expand.
+
+Linked lists are dynamic because each node is created individually. They grow in memory as needed.
+
+* When to prefer a linked list over an array
+
+Use a linked list when:
+
+You need frequent insertions or deletions.
+
+You don’t know the number of elements in advance.
+
+Memory size is limited and cannot allocate a large block at once.
+
+4. Real-world use cases
+Stack (LIFO – last in, first out)
+
+Undo/redo operations
+
+Browser back button
+
+Function call stack
+
+Queue (FIFO – first in, first out)
+
+Printing jobs
+
+Waiting lines (bank, hospital)
+
+Task scheduling in OS
+
+Linked List
+
+Music playlist next/previous
+
+Navigation through history
+
+Implementing dynamic memory structures
+
+
+
+
+PART B
